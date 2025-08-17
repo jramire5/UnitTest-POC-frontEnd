@@ -1,0 +1,58 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Home Page should match snapshot 1`] = `
+<div>
+  <div
+    class="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100"
+  >
+    <div
+      class="container mx-auto px-4 py-8"
+    >
+      <header
+        class="text-center mb-8"
+      >
+        <h1
+          class="text-4xl font-bold text-gray-800 mb-2"
+        >
+          <span
+            class="text-blue-600"
+          >
+            📋
+          </span>
+           Sistema de Gestión de Colas
+        </h1>
+        <p
+          class="text-gray-600"
+        >
+          Gestiona tus entradas de cola de manera eficiente
+        </p>
+      </header>
+      <div
+        class="grid grid-cols-1 lg:grid-cols-2 gap-8"
+      >
+        <div
+          class="space-y-6"
+        >
+          <div
+            data-testid="queue-form"
+          >
+            Queue Form Component
+          </div>
+          <div
+            data-testid="queue-actions"
+          >
+            Queue Actions Component
+          </div>
+        </div>
+        <div>
+          <div
+            data-testid="queue-results"
+          >
+            Queue Results Component
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
